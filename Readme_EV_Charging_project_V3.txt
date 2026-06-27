@@ -169,7 +169,7 @@ Forecasting future charging demand using predictive models.
 ## 🔗 Useful Links
 ### Repository
 
-[GitHub Repository]
+https://github.com/Jejoxelbarbaro/team-api-ev-charging/tree/main
 
 ### Presentation
 
